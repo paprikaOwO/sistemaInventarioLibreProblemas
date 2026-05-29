@@ -1,0 +1,18 @@
+No. Transacciones: 1
+Total de ventas: 80.0
+Nombre del Cajero: Rodrigo
+Total de efectivo: 20.0
+Diferencia respecto al total: 40.0
+Ajustes de inventario
+Ajustes de efectivo
+Razon: test
+Monto: 20.0
+Razon: test2
+Monto: 40.0
+Tickets
+0
+2026-05-29T14:46:40.130101
+CANT. | PRECIO | ARTICULO | TOTAL
+2 | 40.0 | Fabuloso | 80.0
+Total: 80.0
+Atendido por: Rodrigo

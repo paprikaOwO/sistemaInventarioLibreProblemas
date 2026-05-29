@@ -1,0 +1,5 @@
+No. Transacciones: 1
+Total de ventas: 80.0
+Nombre del Cajero: Rodrigo
+Total de efectivo: 20.0
+Diferencia respecto al total: 40.0

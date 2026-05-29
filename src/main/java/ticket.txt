@@ -1,0 +1,8 @@
+Productos de Limpieza
+0
+2026-05-29T14:46:40.130101
+CANT. | PRECIO | ARTICULO | TOTAL
+2 | 40.0 | Fabuloso | 80.0
+Total: 80.0
+Los productos tienen un tiempo de una semana para devoluciones
+Atendido por: Rodrigo

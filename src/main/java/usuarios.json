@@ -1,0 +1,14 @@
+{
+  "usuarios": [
+    {
+      "nombre": "Rodrigo",
+      "tipo": "admin",
+      "password": "002016"
+    },
+    {
+      "nombre": "Erik",
+      "tipo": "empleado",
+      "password": "646464m"
+    }
+  ]
+}
